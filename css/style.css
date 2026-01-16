@@ -1,0 +1,171 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+
+.hero-header {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.55);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay h1 {
+    margin-bottom: 20px;
+    font-size: 36px;
+    color: #ff6666;
+}
+
+
+.nav-menu {
+    list-style: none;
+    display: flex;             
+    justify-content: center;   
+    gap: 25px;                 
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #ffcc00;
+}
+
+
+.intro {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #1f1f1f;
+}
+
+.highlights {
+    display: flex;
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: #ff6666;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #2a2a2a;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+
+.repertoar-intro {
+    text-align: center;
+    background-color: #ff6666;
+    color: white;
+    padding: 30px 20px;
+}
+
+
+.movies {
+    display: grid;                  
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;                        
+    padding: 30px 20px;
+    background-color: #121212;
+}
+
+.movie {
+    text-align: center;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s; 
+}
+
+.movie-img {
+    width: 100%;
+    height: 550px;               
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+
+.movie:hover {
+    transform: scale(1.05);
+}
+
+
+.site-footer {
+    background-color: #111;
+    color: white;
+    text-align: center; 
+    padding: 20px;
+}
+
+
+
+.simple-form input,
+.simple-form textarea {
+    width: 90%;              
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.simple-form textarea {
+    height: 80px;
+    resize: none;
+}
+
+.simple-form button {
+    width: 50%;              
+    padding: 8px;
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.simple-form button:hover {
+    background-color: #ff4c4c;
+}
+
+.movie .simple-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
